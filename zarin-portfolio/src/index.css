@@ -1,0 +1,29 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+a:hover {
+  color: #00e5ff !important;
+}
+
+.nav-toggle {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .two-col {
+    grid-template-columns: 1fr !important;
+  }
+  .nav-links-desktop {
+    display: none !important;
+  }
+  .nav-toggle {
+    display: block !important;
+  }
+}
