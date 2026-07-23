@@ -38,9 +38,7 @@ Then open the local URL it prints (usually http://localhost:5173).
 
 ## Deploy to Vercel (same flow as PothChola)
 
-1. Push this project to a GitHub repo, for example your existing
-   `Portfolio` repo (replace the old `porfolio.html` with these files).
-2. Go to vercel.com, sign in with GitHub, click "Add New Project."
+1. Go to vercel.com, sign in with GitHub, click "Add New Project."
 3. Select the repo. Vercel auto-detects Vite — leave the default build
    settings (`npm run build`, output directory `dist`).
 4. Click Deploy. You'll get a live URL in about a minute, and every future
