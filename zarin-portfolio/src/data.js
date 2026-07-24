@@ -3,9 +3,9 @@
 
 export const PROFILE = {
   name: { first: "Zarin Tasnim", last: "Raisa" },
-  tag: "CSE Student — Cybersecurity & Distributed Systems — Open to Work",
-  title: "Full-Stack Developer & Network Security Researcher",
-  desc: "Final-year CSE student at BRAC University, researching hardware-rooted trust for federated learning systems. CCNA certified across three modules, building full-stack products end to end.",
+  tag: "CSE Student — Full-Stack Developer — Open to Work",
+  title: "Full-Stack Developer, CSE Student with a Security Focus",
+  desc: "Final-year CSE student at BRAC University, building full-stack products end to end and researching hardware-rooted trust for federated learning systems as part of my undergraduate thesis. CCNA certified across three modules.",
   status: [
     { label: "Open to work", dot: true },
     { label: "Dhaka, Bangladesh" },
@@ -18,7 +18,7 @@ export const ABOUT = {
   paragraphs: [
     "I'm Zarin Tasnim Raisa, a final-year Computer Science & Engineering student at BRAC University. My thesis, DLTF, designs a hardware-rooted trust framework for federated learning, using TPM device attestation and a Bayesian reputation engine to decide how much a device's updates should be trusted.",
     "With three modules of Cisco CCNA completed, I have solid foundations in routing, switching, VLANs, and network security architecture, and I pair that with full-stack development across React, Node, and Express on real, deployed products.",
-    "Outside of code, I've spent two years volunteering in campus animal welfare, and I'm now leading the proposal for BRACU EcoFriends, a structured animal-welfare program under BRAC University's Civic Engagement Cell, currently under faculty review.",
+    "Outside of code, I've spent two years volunteering in campus animal welfare, and I'm now leading the proposal for BRACU EcoFriends, a structured animal-welfare program to run under BRAC University's Civic Engagement Cell in collaboration with PAW Foundation, Bangladesh, currently under faculty review.",
   ],
   highlights: [
     { tag: "THESIS", title: "TPM-Backed Trust for Federated Learning", sub: "Bayesian Beta reputation engine, HMAC-signed audit chain" },
@@ -94,7 +94,7 @@ export const EXPERIENCE = [
     role: "Founding Organizer (proposal stage)",
     org: "BRACU EcoFriends",
     period: "2024 — Present",
-    desc: "Initiated and am driving the proposal for a student-run animal welfare program under the university's Civic Engagement Cell. Authored the founding policy document with a faculty supervisor, defining an institution-neutral three-phase framework: Foundation, Growth, Legacy, currently under faculty and university review.",
+    desc: "Initiated and am driving the proposal for a student-run animal welfare program under BRAC University's Civic Engagement Cell, in collaboration with PAW Foundation, Bangladesh. Authored the founding policy document with a faculty supervisor, defining an institution-neutral three-phase framework: Foundation, Growth, Legacy, currently under faculty and university review.",
     tags: ["Proposal Writing", "Governance Design", "CNVR Strategy"],
   },
   {
