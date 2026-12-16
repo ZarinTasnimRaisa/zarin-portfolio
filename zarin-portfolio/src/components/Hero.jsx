@@ -48,7 +48,8 @@ export default function Hero() {
       </p>
 
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", marginBottom: "3rem" }}>
-        <a href="#projects" style={btnPrimary}>View Projects</a>
+        <a href="#publications" style={btnPrimary}>View Publications</a>
+        <a href="#research" style={btnOutline}>Research</a>
         <a href="#contact" style={btnOutline}>Get in Touch</a>
       </div>
 

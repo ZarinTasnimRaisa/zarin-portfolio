@@ -34,11 +34,11 @@ export default function Nav() {
       }}
     >
       <div style={{ fontFamily: theme.fontMono, fontSize: "0.95rem", color: theme.accent, letterSpacing: "0.05em" }}>
-        ZTR<span style={{ color: theme.textDim }}>/</span>DEV
+        ZTR<span style={{ color: theme.textDim }}>/</span>RESEARCH
       </div>
 
       {/* Desktop links */}
-      <ul className="nav-links-desktop" style={{ display: "flex", gap: "1.8rem", listStyle: "none", margin: 0, padding: 0 }}>
+      <ul className="nav-links-desktop" style={{ display: "flex", gap: "1.3rem", listStyle: "none", margin: 0, padding: 0 }}>
         {NAV_LINKS.map((id) => (
           <li key={id}>
             <a href={`#${id}`} style={linkStyle}>{id}</a>
