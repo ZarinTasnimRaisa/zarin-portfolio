@@ -1,6 +1,6 @@
 import { theme } from "../theme.js";
 import { ABOUT } from "../data.js";
-import { Reveal, SectionHeader, sectionStyle } from "./Common.jsx";
+import { Reveal, SectionHeader, Tag, sectionStyle } from "./Common.jsx";
 
 export default function About() {
   return (
@@ -13,6 +13,10 @@ export default function About() {
             {ABOUT.paragraphs.map((p, i) => (
               <p key={i} style={{ color: theme.text, lineHeight: 1.9, marginBottom: "1rem" }}>{p}</p>
             ))}
+            <div style={{ fontFamily: theme.fontHead, fontSize: "0.85rem", fontWeight: 600, letterSpacing: "0.15em", textTransform: "uppercase", color: theme.accent, margin: "1.5rem 0 0.8rem" }}>Research Interests</div>
+            <div style={{ display: "flex", flexWrap: "wrap", gap: "0.5rem" }}>
+              {ABOUT.interests.map((t) => <Tag key={t}>{t}</Tag>)}
+            </div>
           </div>
         </Reveal>
 

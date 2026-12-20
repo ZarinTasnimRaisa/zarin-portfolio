@@ -2,6 +2,9 @@ import { theme } from "./theme.js";
 import Nav from "./components/Nav.jsx";
 import Hero from "./components/Hero.jsx";
 import About from "./components/About.jsx";
+import Education from "./components/Education.jsx";
+import Publications from "./components/Publications.jsx";
+import Research from "./components/Research.jsx";
 import Skills from "./components/Skills.jsx";
 import Projects from "./components/Projects.jsx";
 import Experience from "./components/Experience.jsx";
@@ -15,8 +18,11 @@ export default function App() {
       <Nav />
       <Hero />
       <About />
-      <Skills />
+      <Education />
+      <Publications />
+      <Research />
       <Projects />
+      <Skills />
       <Experience />
       <Certificates />
       <Contact />

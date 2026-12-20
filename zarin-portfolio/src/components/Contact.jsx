@@ -8,11 +8,13 @@ export function Contact() {
       <SectionHeader eyebrow="get_in_touch" title="Contact" />
       <Reveal>
         <div style={{ display: "flex", flexDirection: "column", gap: "0.7rem", maxWidth: 480 }}>
-          {CONTACT_LINKS.map((c) => (
-            <a
-              key={c.label}
+          {CONTACT_LINKS.map((c) => {
+            const Tag = c.href ? "a" : "div";
+            return (
+            <Tag
+              key={c.value}
               href={c.href}
-              target={c.href.startsWith("http") ? "_blank" : undefined}
+              target={c.href && c.href.startsWith("http") ? "_blank" : undefined}
               rel="noreferrer"
               style={{ display: "flex", alignItems: "center", gap: "1rem", padding: "0.85rem 1.2rem", background: theme.bg3, border: `1px solid ${theme.border}`, borderRadius: 3, textDecoration: "none", color: theme.text, fontSize: "0.88rem" }}
             >
@@ -20,8 +22,9 @@ export function Contact() {
                 {c.label}
               </span>
               {c.value}
-            </a>
-          ))}
+            </Tag>
+            );
+          })}
         </div>
       </Reveal>
     </section>

@@ -16,6 +16,15 @@ a:hover {
   display: none;
 }
 
+@media (max-width: 1100px) {
+  .nav-links-desktop {
+    display: none !important;
+  }
+  .nav-toggle {
+    display: block !important;
+  }
+}
+
 @media (max-width: 768px) {
   .two-col {
     grid-template-columns: 1fr !important;

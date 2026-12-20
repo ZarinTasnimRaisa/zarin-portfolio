@@ -10,7 +10,7 @@ export const theme = {
   textDim: "#6e7681",
   border: "rgba(0, 229, 255, 0.15)",
   border2: "rgba(0, 229, 255, 0.3)",
-  fontMono: "'Share Tech Mono', monospace",
-  fontHead: "'Rajdhani', sans-serif",
-  fontBody: "'Exo 2', sans-serif",
+  fontMono: "'IBM Plex Mono', monospace",
+  fontHead: "'Source Serif 4', Georgia, serif",
+  fontBody: "'Inter', system-ui, sans-serif",
 };

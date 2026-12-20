@@ -29,7 +29,6 @@ export default function Hero() {
       />
 
       <p style={{ fontFamily: theme.fontMono, fontSize: "0.8rem", color: theme.accent2, letterSpacing: "0.2em", marginBottom: "1.5rem" }}>
-        <span style={{ color: theme.accent }}>{"> "}</span>
         {PROFILE.tag}
       </p>
 
@@ -48,7 +47,8 @@ export default function Hero() {
       </p>
 
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", marginBottom: "3rem" }}>
-        <a href="#projects" style={btnPrimary}>View Projects</a>
+        <a href="#publications" style={btnPrimary}>View Publications</a>
+        <a href="#research" style={btnOutline}>Research</a>
         <a href="#contact" style={btnOutline}>Get in Touch</a>
       </div>
 
