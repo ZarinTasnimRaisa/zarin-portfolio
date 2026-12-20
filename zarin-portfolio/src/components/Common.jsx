@@ -42,8 +42,7 @@ export function SectionHeader({ eyebrow, title }) {
     <Reveal>
       <div style={{ marginBottom: "3rem" }}>
         <p style={{ fontFamily: theme.fontMono, fontSize: "0.75rem", color: theme.accent2, letterSpacing: "0.2em", marginBottom: "0.5rem" }}>
-          <span style={{ color: theme.textDim }}>{"// "}</span>
-          {eyebrow}
+          {eyebrow.replace(/_/g, " ").toUpperCase()}
         </p>
         <h2 style={{ fontFamily: theme.fontHead, fontSize: "clamp(1.8rem, 4vw, 2.8rem)", fontWeight: 700, color: "#fff", letterSpacing: "0.02em", lineHeight: 1, margin: 0 }}>
           {title}

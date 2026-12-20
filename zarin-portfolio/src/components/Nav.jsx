@@ -33,8 +33,8 @@ export default function Nav() {
         height: 60,
       }}
     >
-      <div style={{ fontFamily: theme.fontMono, fontSize: "0.95rem", color: theme.accent, letterSpacing: "0.05em" }}>
-        ZTR<span style={{ color: theme.textDim }}>/</span>RESEARCH
+      <div style={{ fontFamily: theme.fontMono, fontFamily: theme.fontHead, fontSize: "1.1rem", fontWeight: 600, color: "#fff" }}>
+        Zarin Tasnim Raisa
       </div>
 
       {/* Desktop links */}

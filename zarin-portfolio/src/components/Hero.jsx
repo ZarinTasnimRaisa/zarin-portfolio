@@ -29,7 +29,6 @@ export default function Hero() {
       />
 
       <p style={{ fontFamily: theme.fontMono, fontSize: "0.8rem", color: theme.accent2, letterSpacing: "0.2em", marginBottom: "1.5rem" }}>
-        <span style={{ color: theme.accent }}>{"> "}</span>
         {PROFILE.tag}
       </p>
 

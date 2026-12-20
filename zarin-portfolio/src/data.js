@@ -5,7 +5,7 @@
 export const PROFILE = {
   name: { first: "Zarin Tasnim", last: "Raisa" },
   tag: "CSE Graduate — Cybersecurity & Digital Forensics Research",
-  title: "Researcher in Digital Forensics and Trustworthy Machine Learning",
+  title: "Early-Career Researcher in Digital Forensics and Trustworthy Machine Learning",
   desc: "Computer Science and Engineering graduate from BRAC University (2026) focused on cybersecurity and digital forensics. My research spans AI-generated multimedia evidence analysis and hardware-rooted trust for federated learning, with a long-term goal of a PhD and a research career.",
   status: [
     { label: "BSc CSE, BRAC University (2026)", dot: true },
@@ -217,9 +217,11 @@ export const LANGUAGES = [
 
 export const CONTACT_LINKS = [
   { label: "EMAIL", value: "zarin.tasnim.raisa1@gmail.com", href: "mailto:zarin.tasnim.raisa1@gmail.com" },
+  { label: "EMAIL", value: "za.rin.tasnim.rai.saa@gmail.com", href: "mailto:za.rin.tasnim.rai.saa@gmail.com" },
   { label: "SCHOLAR", value: "Google Scholar", href: "https://scholar.google.com/citations?user=7qIH8rAAAAAJ&hl=en" },
   { label: "LINKEDIN", value: "linkedin.com/in/zarin-tasnim-raisa-032998292", href: "https://linkedin.com/in/zarin-tasnim-raisa-032998292" },
   { label: "GITHUB", value: "github.com/ZarinTasnimRaisa", href: "https://github.com/ZarinTasnimRaisa" },
+  { label: "WECHAT", value: "zarin_tasnim_raisa" },
   { label: "PHONE", value: "+880 1600-334296", href: "tel:+8801600334296" },
 ];
 
