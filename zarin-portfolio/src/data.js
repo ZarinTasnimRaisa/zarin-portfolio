@@ -31,7 +31,7 @@ export const ABOUT = {
   ],
   highlights: [
     { tag: "THESIS", title: "DLTF: Hardware-Rooted Trust for Federated Learning", sub: "TPM 2.0 attestation, reputation engine, smart-contract ban ledger" },
-    { tag: "PUBLICATIONS", title: "2 Review Articles + 1 Under Review", sub: "Multimedia forensics, AI-powered cyber defense; NSysS 2026 (ACM)" },
+    { tag: "PUBLICATIONS", title: "1 Conference Paper + 2 Review Articles", sub: "NSysS '26 (ACM); multimedia forensics, AI-powered cyber defense" },
     { tag: "AWARD", title: "Best Oral Presentation, CASH 5.0 2026", sub: "Eudoxia Research University, USA" },
     { tag: "RESEARCH", title: "Research Assistant", sub: "SRB Global Research Institute, since September 2026" },
   ],
@@ -64,9 +64,12 @@ export const EDUCATION = [
 export const PUBLICATIONS = [
   {
     title: "Hardware-Rooted Persistent Reputation for Federated Learning",
-    venue: "NSysS 2026, the 13th International Conference on Next Generation Computing, Communication, Systems and Security (ACM)",
-    status: "Under review",
-    note: "Co-authored with my thesis team; my contribution: reputation engine, smart-contract ban ledger and system integration.",
+    authors: "Faiyaz, T. A., Shad, S. H., Raisa, Z. T., Ahad, A., Bhoumik, P., & Ferdous, M. S.",
+    venue: "Proceedings of the 13th International Conference on Next Generation Computing, Communication, Systems and Security (NSysS '26), ACM, 96-103",
+    year: "2026",
+    status: "Conference paper",
+    note: "My contribution: I proposed the reputation engine and worked with a teammate on the blockchain integration.",
+    link: "https://doi.org/10.1145/3872188.3872198",
   },
   {
     title: "From Cloud Complexity to Intelligent Cyber Resilience Through AI-Powered Defense and Strengthened Digital Governance",
@@ -91,7 +94,7 @@ export const RESEARCH = [
     org: "BRAC University",
     period: "June 2025 to August 2026",
     meta: "Supervisor: Partha Bhoumik · Co-supervisor: Prof. Dr. Md Sadek Ferdous",
-    desc: "In a four-member team, we built a framework that uses TPM 2.0 hardware attestation to bind reputation and sanctions to a device in federated learning, so a misbehaving client cannot re-register under a new identity. I proposed the reputation engine, merging established reputation formulas into one scoring model, then built the smart-contract ban ledger and integrated all modules into a working end-to-end system. The system was evaluated against label-flipping, backdoor, and Sybil attacks.",
+    desc: "In a four-member team, we built a framework that uses TPM 2.0 hardware attestation to bind reputation and sanctions to a device in federated learning, so a misbehaving client cannot re-register under a new identity. I proposed the reputation engine, merging established reputation formulas into one scoring model, and worked with a teammate on the blockchain integration. The system was evaluated against label-flipping, backdoor, and Sybil attacks.",
     tags: ["Python", "TPM 2.0", "Federated Learning", "Smart Contracts", "Bayesian Statistics"],
     link: "https://github.com/ZarinTasnimRaisa/DLTF-Hardware-Rooted-Trust-Lifecycle-for-Federated-Learning",
     linkLabel: "View Code",
