@@ -41,8 +41,7 @@ export const EDUCATION = [
   {
     degree: "BSc in Computer Science and Engineering",
     school: "BRAC University, Bangladesh",
-    period: "2021 to 2026 (graduated August 2026)",
-    detail: "CGPA 3.21/4.00",
+    period: "2021 to 2026 (graduated September 2026)",
   },
   {
     degree: "Mathematics (transferred to BRAC University)",
@@ -92,7 +91,7 @@ export const RESEARCH = [
   {
     role: "BSc Thesis — DLTF: Decentralized Learning Trust Federation",
     org: "BRAC University",
-    period: "June 2025 to August 2026",
+    period: "June 2025 to September 2026",
     meta: "Supervisor: Partha Bhoumik · Co-supervisor: Prof. Dr. Md Sadek Ferdous",
     desc: "In a four-member team, we built a framework that uses TPM 2.0 hardware attestation to bind reputation and sanctions to a device in federated learning, so a misbehaving client cannot re-register under a new identity. I proposed the reputation engine, merging established reputation formulas into one scoring model, and worked with a teammate on the blockchain integration. The system was evaluated against label-flipping, backdoor, and Sybil attacks.",
     tags: ["Python", "TPM 2.0", "Federated Learning", "Smart Contracts", "Bayesian Statistics"],
@@ -214,15 +213,14 @@ export const CERTS = [
 
 export const LANGUAGES = [
   { name: "Bengali", level: "Native" },
-  { name: "English", level: "Fluent; English-medium degree; Duolingo" },
+  { name: "English", level: "Fluent; English-medium degree" },
   { name: "Mandarin", level: "Beginner, learning" },
 ];
 
 export const CONTACT_LINKS = [
-  { label: "EMAIL", value: "zarin.tasnim.raisa1@gmail.com", href: "mailto:zarin.tasnim.raisa1@gmail.com" },
   { label: "EMAIL", value: "za.rin.tasnim.rai.saa@gmail.com", href: "mailto:za.rin.tasnim.rai.saa@gmail.com" },
   { label: "SCHOLAR", value: "Google Scholar", href: "https://scholar.google.com/citations?user=7qIH8rAAAAAJ&hl=en" },
-  { label: "LINKEDIN", value: "linkedin.com/in/zarin-tasnim-raisa-032998292", href: "https://linkedin.com/in/zarin-tasnim-raisa-032998292" },
+  { label: "LINKEDIN", value: "linkedin.com/in/zarintasnimraisa", href: "https://linkedin.com/in/zarintasnimraisa" },
   { label: "GITHUB", value: "github.com/ZarinTasnimRaisa", href: "https://github.com/ZarinTasnimRaisa" },
   { label: "WECHAT", value: "zarin_tasnim_raisa" },
   { label: "PHONE", value: "+880 1600-334296", href: "tel:+8801600334296" },
